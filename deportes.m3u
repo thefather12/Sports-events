@@ -1,67 +1,67 @@
 #EXTM3U
-#EXTINF:-1 group-title="Fútbol",FIFA+ Hispanic America
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Fútbol",FIFA+ Hispanic America
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
-#EXTINF:-1 group-title="Fútbol",FIFA+ Spain
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Fútbol",FIFA+ Spain
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 group-title="Fútbol",Fox Deportes
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Fútbol",Fox Deportes
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
-#EXTINF:-1 group-title="Fútbol",beIN SPORTS XTRA en Espanol
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Fútbol",beIN SPORTS XTRA en Espanol
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 group-title="Fútbol",Golazo Network
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" group-title="Fútbol",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
-#EXTINF:-1 group-title="Fútbol",CBS Sports Golazo Network
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Fútbol",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 group-title="Fútbol",TyC Sports
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Fútbol",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 group-title="Deportes en vivo",beIN SPORTS XTRA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="Deportes en vivo",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deportes en vivo",NBC Sports NOW
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EzNf2Yx.png" group-title="Deportes en vivo",NBC Sports NOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-#EXTINF:-1 group-title="Deportes en vivo",Fubo Sports Network
+#EXTINF:-1 tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Deportes en vivo",Fubo Sports Network
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="Deportes en vivo",ESPN8: The Ocho
+#EXTINF:-1 tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Deportes en vivo",ESPN8: The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 group-title="Deportes en vivo",SportsGrid
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ulGKX30.png" group-title="Deportes en vivo",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Deportes en vivo",talkSPORT
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="Deportes en vivo",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="Ligas USA",MLB
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ym3su2J.png" group-title="Ligas USA",MLB
 https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
-#EXTINF:-1 group-title="Ligas USA",NHL Network
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Ligas USA",NHL Network
 https://nhl-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Ligas USA",ACC Digital Network
+#EXTINF:-1 tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Ligas USA",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Ligas USA",Pac-12 Insider
+#EXTINF:-1 tvg-logo="https://i.imgur.com/736QREy.png" group-title="Ligas USA",Pac-12 Insider
 https://pac12-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Combate",PFL MMA
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="Combate",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
-#EXTINF:-1 group-title="Combate",FITE 24/7
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ESV6qgH.png" group-title="Combate",FITE 24/7
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
-#EXTINF:-1 group-title="Combate",Glory Kickboxing Poland
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="Combate",Glory Kickboxing Poland
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
-#EXTINF:-1 group-title="Combate",MMA-TV.com
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Combate",MMA-TV.com
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 group-title="Motor y extremos",Red Bull TV
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Motor y extremos",Red Bull TV
 https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
-#EXTINF:-1 group-title="Motor y extremos",FloRacing
+#EXTINF:-1 tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="Motor y extremos",FloRacing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Motor y extremos",Racer Network
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg" group-title="Motor y extremos",Racer Network
 https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="Motor y extremos",Rally TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="Motor y extremos",Rally TV
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
-#EXTINF:-1 group-title="Motor y extremos",NHRA TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="Motor y extremos",NHRA TV
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
-#EXTINF:-1 group-title="Motor y extremos",FUEL TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="Motor y extremos",FUEL TV
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:-1 group-title="Más deportes",Tennis Channel
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="Más deportes",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 group-title="Más deportes",PGA Tour
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J0TY9dG.png" group-title="Más deportes",PGA Tour
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="Más deportes",PBR RidePass
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gUxH97E.png" group-title="Más deportes",PBR RidePass
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
-#EXTINF:-1 group-title="Más deportes",Eurovision Sport
+#EXTINF:-1 tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="Más deportes",Eurovision Sport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-#EXTINF:-1 group-title="Más deportes",Unbeaten
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="Más deportes",Unbeaten
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
-#EXTINF:-1 group-title="Más deportes",Trace Sport Stars
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Más deportes",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
