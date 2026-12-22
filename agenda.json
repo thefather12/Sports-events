@@ -1,0 +1,119 @@
+[
+ {
+  "canales": [
+   "beIN",
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "12:45",
+  "liga": "Primeira Liga",
+  "local": "Braga",
+  "transmision": "beIN Sports",
+  "visita": "Académico Viseu",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+ },
+ {
+  "canales": [
+   "Telemundo",
+   "CBS",
+   "Golazo"
+  ],
+  "deporte": "Fútbol",
+  "estelar": true,
+  "fecha": "2026-12-22",
+  "hora": "14:00",
+  "liga": "Supercopa de Italia · Final",
+  "local": "Inter",
+  "transmision": "Telemundo / CBS",
+  "visita": "Lazio",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+ },
+ {
+  "canales": [
+   "beIN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "14:45",
+  "liga": "Primeira Liga",
+  "local": "Sporting CP",
+  "transmision": "beIN Sports",
+  "visita": "Estoril",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "18:00",
+  "liga": "NBA",
+  "local": "Raptors",
+  "transmision": "NBA",
+  "visita": "Wizards",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/was.png"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "19:00",
+  "liga": "NBA",
+  "local": "Pistons",
+  "transmision": "NBA",
+  "visita": "Thunder",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+ },
+ {
+  "canales": [
+   "Azteca Deportes",
+   "ESPN",
+   "Fox Deportes",
+   "Claro Sports"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "20:00",
+  "liga": "Liga MX Femenil · Final-Vuelta",
+  "local": "América",
+  "transmision": "Liga MX Femenil",
+  "visita": "Monterrey",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-22",
+  "hora": "21:30",
+  "liga": "NBA",
+  "local": "Mavericks",
+  "transmision": "NBA",
+  "visita": "Warriors",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+ }
+]
