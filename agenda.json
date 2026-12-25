@@ -6,12 +6,26 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
+  "hora": "06:45",
+  "liga": "Liga de Irán",
+  "local": "Persepolis",
+  "transmision": "Shabake 3",
+  "visita": "Chadormalu"
+ },
+ {
+  "canales": [
+   "beIN",
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-25",
   "hora": "06:50",
   "liga": "UAE Pro League",
-  "local": "Al Nasr",
+  "local": "Al Jazira",
   "transmision": "Abu Dhabi Sports",
-  "visita": "Khor Fakkan"
+  "visita": "Al Dhafra"
  },
  {
   "canales": [
@@ -19,12 +33,12 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "08:00",
-  "liga": "Copa de Turquía",
-  "local": "Göztepe",
-  "transmision": "beIN Sports",
-  "visita": "Çorum"
+  "fecha": "2026-12-25",
+  "hora": "07:00",
+  "liga": "Liga de Túnez",
+  "local": "Stade Tunisien",
+  "transmision": "Diwan Sport",
+  "visita": "JS Omrane"
  },
  {
   "canales": [
@@ -33,109 +47,43 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "09:00",
-  "liga": "Liga de Egipto",
-  "local": "Al Ittihad de Alejandría",
-  "transmision": "ON Sport Plus",
-  "visita": "ZED"
- },
- {
-  "canales": [
-   "beIN",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "hora": "09:35",
   "liga": "UAE Pro League",
-  "local": "Al Sharjah",
+  "local": "Shabab Al Ahli",
   "transmision": "Abu Dhabi Sports",
-  "visita": "Al Ain"
+  "visita": "Al Wahda"
  },
  {
   "canales": [
-   "beIN"
+   "beIN",
+   "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "10:00",
-  "liga": "Copa de Turquía",
-  "local": "Trabzonspor",
-  "transmision": "beIN Sports",
-  "visita": "Sebat Gençlik"
- },
- {
-  "canales": [
-   "beIN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "11:30",
-  "liga": "Copa de Turquía",
-  "local": "Beşiktaş",
-  "transmision": "beIN Sports",
-  "visita": "Eskişehirspor"
+  "fecha": "2026-12-25",
+  "hora": "11:00",
+  "liga": "Ligue 1 de Argelia · Derbi de Argel",
+  "local": "USM Alger",
+  "transmision": "EPTV",
+  "visita": "MC Alger"
  },
  {
   "canales": [
    "ESPN",
+   "TNT",
    "Fox Deportes"
   ],
-  "deporte": "Fútbol",
+  "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "11:30",
-  "liga": "Superliga de Albania",
-  "local": "Teuta Durrës",
-  "transmision": "DAZN",
-  "visita": "Egnatia"
- },
- {
-  "canales": [
-   "beIN",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "12:00",
-  "liga": "Botola Pro · Derbi de Casablanca",
-  "local": "Raja Casablanca",
-  "transmision": "Arryadia",
-  "visita": "Wydad Casablanca"
- },
- {
-  "canales": [
-   "beIN",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "12:00",
-  "liga": "Liga de Egipto",
-  "local": "Ceramica Cleopatra",
-  "transmision": "ON Sport 1",
-  "visita": "Al Ahly"
- },
- {
-  "canales": [
-   "ESPN",
-   "Fox Deportes",
-   "Claro Sports"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-24",
-  "hora": "14:00",
-  "liga": "Premier League de Jamaica",
-  "local": "Tru-Juice",
-  "transmision": "Premier League de Jamaica",
-  "visita": "Montego Bay United"
+  "fecha": "2026-12-25",
+  "hora": "11:00",
+  "liga": "NBA · Navidad",
+  "local": "Knicks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "transmision": "ABC / ESPN",
+  "visita": "Spurs"
  },
  {
   "canales": [
@@ -144,14 +92,130 @@
    "Telemundo"
   ],
   "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "12:00",
+  "liga": "NFL · Navidad",
+  "local": "Bears",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+  "transmision": "Netflix",
+  "visita": "Packers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "13:30",
+  "liga": "NBA · Navidad",
+  "local": "Celtics",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+  "transmision": "ABC / ESPN",
+  "visita": "Heat"
+ },
+ {
+  "canales": [
+   "beIN",
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "14:00",
+  "liga": "Botola Pro de Marruecos",
+  "local": "Kawkab Marrakech",
+  "transmision": "Arryadia",
+  "visita": "FUS Rabat"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "15:30",
+  "liga": "NFL · Navidad",
+  "local": "Broncos",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+  "transmision": "Netflix",
+  "visita": "Bills"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
   "estelar": true,
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
+  "hora": "16:00",
+  "liga": "NBA · Navidad",
+  "local": "Lakers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+  "transmision": "ABC / ESPN",
+  "visita": "76ers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "19:00",
+  "liga": "NBA · Navidad",
+  "local": "Timberwolves",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "transmision": "ABC / ESPN",
+  "visita": "Thunder"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-25",
   "hora": "19:15",
-  "liga": "NFL · Thursday Night Football",
-  "local": "Eagles",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-  "transmision": "Prime Video",
-  "visita": "Texans"
+  "liga": "NFL · Navidad",
+  "local": "Seahawks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+  "transmision": "FOX",
+  "visita": "Rams"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-25",
+  "hora": "21:30",
+  "liga": "NBA · Navidad",
+  "local": "Warriors",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+  "transmision": "ABC / ESPN",
+  "visita": "Nuggets"
  }
 ]
