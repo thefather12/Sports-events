@@ -1,72 +1,87 @@
 [
  {
   "canales": [
-   "beIN",
+   "Telemundo",
    "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "06:45",
-  "liga": "Liga de Irán",
-  "local": "Persepolis",
-  "transmision": "Shabake 3",
-  "visita": "Chadormalu"
+  "fecha": "2026-12-26",
+  "hora": "06:30",
+  "liga": "Premier League · Boxing Day",
+  "local": "Aston Villa",
+  "transmision": "USA Network",
+  "visita": "Leeds United"
  },
  {
   "canales": [
-   "beIN",
+   "Telemundo",
    "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "06:50",
-  "liga": "UAE Pro League",
-  "local": "Al Jazira",
-  "transmision": "Abu Dhabi Sports",
-  "visita": "Al Dhafra"
+  "fecha": "2026-12-26",
+  "hora": "09:00",
+  "liga": "Premier League · Boxing Day",
+  "local": "Everton",
+  "transmision": "USA Network / Universo",
+  "visita": "Sunderland"
  },
  {
   "canales": [
-   "beIN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "07:00",
-  "liga": "Liga de Túnez",
-  "local": "Stade Tunisien",
-  "transmision": "Diwan Sport",
-  "visita": "JS Omrane"
- },
- {
-  "canales": [
-   "beIN",
+   "Telemundo",
    "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "09:35",
-  "liga": "UAE Pro League",
-  "local": "Shabab Al Ahli",
-  "transmision": "Abu Dhabi Sports",
-  "visita": "Al Wahda"
+  "fecha": "2026-12-26",
+  "hora": "09:00",
+  "liga": "Premier League · Boxing Day",
+  "local": "Fulham",
+  "transmision": "Peacock",
+  "visita": "Brighton"
  },
  {
   "canales": [
-   "beIN",
+   "Telemundo",
    "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "11:00",
-  "liga": "Ligue 1 de Argelia · Derbi de Argel",
-  "local": "USM Alger",
-  "transmision": "EPTV",
-  "visita": "MC Alger"
+  "fecha": "2026-12-26",
+  "hora": "09:00",
+  "liga": "Premier League · Boxing Day",
+  "local": "Ipswich Town",
+  "transmision": "Peacock",
+  "visita": "Brentford"
+ },
+ {
+  "canales": [
+   "Telemundo",
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "09:00",
+  "liga": "Premier League · Boxing Day",
+  "local": "Tottenham",
+  "transmision": "Peacock",
+  "visita": "Bournemouth"
+ },
+ {
+  "canales": [
+   "Telemundo",
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "11:30",
+  "liga": "Premier League · Boxing Day",
+  "local": "Hull City",
+  "transmision": "NBC / Telemundo",
+  "visita": "Liverpool"
  },
  {
   "canales": [
@@ -76,96 +91,28 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "11:00",
-  "liga": "NBA · Navidad",
-  "local": "Knicks",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-  "transmision": "ABC / ESPN",
-  "visita": "Spurs"
- },
- {
-  "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
-  ],
-  "deporte": "NFL",
-  "estelar": false,
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "hora": "12:00",
-  "liga": "NFL · Navidad",
-  "local": "Bears",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-  "transmision": "Netflix",
-  "visita": "Packers"
+  "liga": "NBA",
+  "local": "Wizards",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+  "transmision": "NBA League Pass",
+  "visita": "Trail Blazers"
  },
  {
   "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "13:30",
-  "liga": "NBA · Navidad",
-  "local": "Celtics",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-  "transmision": "ABC / ESPN",
-  "visita": "Heat"
- },
- {
-  "canales": [
-   "beIN",
+   "Telemundo",
    "ESPN"
   ],
   "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "14:00",
-  "liga": "Botola Pro de Marruecos",
-  "local": "Kawkab Marrakech",
-  "transmision": "Arryadia",
-  "visita": "FUS Rabat"
- },
- {
-  "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
-  ],
-  "deporte": "NFL",
-  "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "15:30",
-  "liga": "NFL · Navidad",
-  "local": "Broncos",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-  "transmision": "Netflix",
-  "visita": "Bills"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
   "estelar": true,
-  "fecha": "2026-12-25",
-  "hora": "16:00",
-  "liga": "NBA · Navidad",
-  "local": "Lakers",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-  "transmision": "ABC / ESPN",
-  "visita": "76ers"
+  "fecha": "2026-12-26",
+  "hora": "14:00",
+  "liga": "Premier League · Boxing Day",
+  "local": "Newcastle United",
+  "transmision": "NBC / Telemundo",
+  "visita": "Manchester City"
  },
  {
   "canales": [
@@ -175,14 +122,14 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "19:00",
-  "liga": "NBA · Navidad",
-  "local": "Timberwolves",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-  "transmision": "ABC / ESPN",
-  "visita": "Thunder"
+  "fecha": "2026-12-26",
+  "hora": "14:30",
+  "liga": "NBA",
+  "local": "Hawks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+  "transmision": "NBA League Pass",
+  "visita": "Hornets"
  },
  {
   "canales": [
@@ -192,14 +139,14 @@
   ],
   "deporte": "NFL",
   "estelar": false,
-  "fecha": "2026-12-25",
-  "hora": "19:15",
-  "liga": "NFL · Navidad",
-  "local": "Seahawks",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-  "transmision": "FOX",
-  "visita": "Rams"
+  "fecha": "2026-12-26",
+  "hora": "15:30",
+  "liga": "NFL · Semana 16",
+  "local": "Colts",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+  "transmision": "NFL Network",
+  "visita": "Bengals"
  },
  {
   "canales": [
@@ -209,13 +156,115 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
+  "hora": "16:00",
+  "liga": "NBA",
+  "local": "Jazz",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+  "transmision": "NBA League Pass",
+  "visita": "Pacers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Nets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+  "transmision": "NBA League Pass",
+  "visita": "Pelicans"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "18:00",
+  "liga": "NBA",
+  "local": "Magic",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "transmision": "NBA League Pass",
+  "visita": "Raptors"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "liga": "NFL · Semana 16",
+  "local": "Vikings",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+  "transmision": "NFL Network",
+  "visita": "Commanders"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "liga": "NBA",
+  "local": "Bulls",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+  "transmision": "NBA League Pass",
+  "visita": "Pistons"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "liga": "NBA",
+  "local": "Mavericks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+  "transmision": "NBA TV",
+  "visita": "Suns"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-26",
   "hora": "21:30",
-  "liga": "NBA · Navidad",
-  "local": "Warriors",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-  "transmision": "ABC / ESPN",
-  "visita": "Nuggets"
+  "liga": "NBA",
+  "local": "Clippers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+  "transmision": "NBA League Pass",
+  "visita": "Grizzlies"
  }
 ]
