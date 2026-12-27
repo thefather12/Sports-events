@@ -1,8 +1,7 @@
 [
  {
   "canales": [
-   "Telemundo",
-   "ESPN"
+   "Telemundo"
   ],
   "deporte": "Fútbol",
   "estelar": false,
@@ -17,8 +16,7 @@
  },
  {
   "canales": [
-   "Telemundo",
-   "ESPN"
+   "Telemundo"
   ],
   "deporte": "Fútbol",
   "estelar": false,
@@ -33,9 +31,7 @@
  },
  {
   "canales": [
-   "CBS",
-   "Fox Deportes",
-   "ESPN"
+   "CBS"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -50,9 +46,7 @@
  },
  {
   "canales": [
-   "CBS",
-   "Fox Deportes",
-   "ESPN"
+   "CBS"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -67,9 +61,7 @@
  },
  {
   "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
+   "Fox"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -84,9 +76,7 @@
  },
  {
   "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
+   "Fox"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -101,9 +91,7 @@
  },
  {
   "canales": [
-   "CBS",
-   "Fox Deportes",
-   "ESPN"
+   "CBS"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -118,9 +106,7 @@
  },
  {
   "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
+   "Fox"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -135,8 +121,7 @@
  },
  {
   "canales": [
-   "Telemundo",
-   "ESPN"
+   "Telemundo"
   ],
   "deporte": "Fútbol",
   "estelar": false,
@@ -150,11 +135,7 @@
   "visita": "Arsenal"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -168,9 +149,7 @@
  },
  {
   "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
+   "Fox"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -185,9 +164,7 @@
  },
  {
   "canales": [
-   "CBS",
-   "Fox Deportes",
-   "ESPN"
+   "CBS"
   ],
   "deporte": "NFL",
   "estelar": false,
@@ -201,11 +178,7 @@
   "visita": "49ers"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -218,11 +191,7 @@
   "visita": "Wizards"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -235,11 +204,7 @@
   "visita": "Hornets"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -252,11 +217,7 @@
   "visita": "Nets"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -269,11 +230,7 @@
   "visita": "Bucks"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -286,11 +243,7 @@
   "visita": "Jazz"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -303,11 +256,7 @@
   "visita": "Trail Blazers"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -320,11 +269,7 @@
   "visita": "Hawks"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -338,9 +283,7 @@
  },
  {
   "canales": [
-   "Telemundo",
-   "ESPN",
-   "Fox Deportes"
+   "ESPN"
   ],
   "deporte": "NFL",
   "estelar": true,
@@ -350,15 +293,11 @@
   "local": "Cowboys",
   "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
   "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-  "transmision": "NBC / Peacock",
+  "transmision": "NBC / Peacock (ESPN en México)",
   "visita": "Jaguars"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -371,11 +310,7 @@
   "visita": "Timberwolves"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
@@ -388,11 +323,7 @@
   "visita": "76ers"
  },
  {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
+  "canales": [],
   "deporte": "NBA",
   "estelar": false,
   "fecha": "2026-12-27",
