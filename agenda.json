@@ -10,6 +10,8 @@
   "hora": "08:00",
   "liga": "Premier League",
   "local": "Coventry City",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
   "transmision": "USA Network / Telemundo",
   "visita": "Chelsea"
  },
@@ -24,6 +26,8 @@
   "hora": "10:30",
   "liga": "Premier League",
   "local": "Manchester United",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
   "transmision": "USA Network / Telemundo",
   "visita": "Nottingham Forest"
  },
@@ -140,6 +144,8 @@
   "hora": "13:00",
   "liga": "Premier League",
   "local": "Crystal Palace",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
   "transmision": "NBC / Peacock / Telemundo",
   "visita": "Arsenal"
  },
