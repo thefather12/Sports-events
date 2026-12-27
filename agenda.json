@@ -6,12 +6,12 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "06:30",
-  "liga": "Premier League · Boxing Day",
-  "local": "Aston Villa",
-  "transmision": "USA Network",
-  "visita": "Leeds United"
+  "fecha": "2026-12-27",
+  "hora": "08:00",
+  "liga": "Premier League",
+  "local": "Coventry City",
+  "transmision": "USA Network / Telemundo",
+  "visita": "Chelsea"
  },
  {
   "canales": [
@@ -20,85 +20,114 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "09:00",
-  "liga": "Premier League · Boxing Day",
-  "local": "Everton",
-  "transmision": "USA Network / Universo",
-  "visita": "Sunderland"
+  "fecha": "2026-12-27",
+  "hora": "10:30",
+  "liga": "Premier League",
+  "local": "Manchester United",
+  "transmision": "USA Network / Telemundo",
+  "visita": "Nottingham Forest"
  },
  {
   "canales": [
-   "Telemundo",
+   "CBS",
+   "Fox Deportes",
    "ESPN"
   ],
-  "deporte": "Fútbol",
+  "deporte": "NFL",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "09:00",
-  "liga": "Premier League · Boxing Day",
-  "local": "Fulham",
-  "transmision": "Peacock",
-  "visita": "Brighton"
- },
- {
-  "canales": [
-   "Telemundo",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "09:00",
-  "liga": "Premier League · Boxing Day",
-  "local": "Ipswich Town",
-  "transmision": "Peacock",
-  "visita": "Brentford"
- },
- {
-  "canales": [
-   "Telemundo",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "09:00",
-  "liga": "Premier League · Boxing Day",
-  "local": "Tottenham",
-  "transmision": "Peacock",
-  "visita": "Bournemouth"
- },
- {
-  "canales": [
-   "Telemundo",
-   "ESPN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "11:30",
-  "liga": "Premier League · Boxing Day",
-  "local": "Hull City",
-  "transmision": "NBC / Telemundo",
-  "visita": "Liverpool"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "hora": "12:00",
-  "liga": "NBA",
-  "local": "Wizards",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-  "transmision": "NBA League Pass",
-  "visita": "Trail Blazers"
+  "liga": "NFL · Semana 16",
+  "local": "Falcons",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+  "transmision": "CBS",
+  "visita": "Buccaneers"
+ },
+ {
+  "canales": [
+   "CBS",
+   "Fox Deportes",
+   "ESPN"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "liga": "NFL · Semana 16",
+  "local": "Ravens",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+  "transmision": "CBS",
+  "visita": "Browns"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "liga": "NFL · Semana 16",
+  "local": "Dolphins",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+  "transmision": "FOX",
+  "visita": "Chargers"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "liga": "NFL · Semana 16",
+  "local": "Saints",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+  "transmision": "FOX",
+  "visita": "Cardinals"
+ },
+ {
+  "canales": [
+   "CBS",
+   "Fox Deportes",
+   "ESPN"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "liga": "NFL · Semana 16",
+  "local": "Jets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+  "transmision": "CBS",
+  "visita": "Patriots"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "12:00",
+  "liga": "NFL · Semana 16",
+  "local": "Steelers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+  "transmision": "FOX",
+  "visita": "Panthers"
  },
  {
   "canales": [
@@ -106,13 +135,13 @@
    "ESPN"
   ],
   "deporte": "Fútbol",
-  "estelar": true,
-  "fecha": "2026-12-26",
-  "hora": "14:00",
-  "liga": "Premier League · Boxing Day",
-  "local": "Newcastle United",
-  "transmision": "NBC / Telemundo",
-  "visita": "Manchester City"
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "13:00",
+  "liga": "Premier League",
+  "local": "Crystal Palace",
+  "transmision": "NBC / Peacock / Telemundo",
+  "visita": "Arsenal"
  },
  {
   "canales": [
@@ -122,31 +151,99 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "hora": "14:30",
   "liga": "NBA",
-  "local": "Hawks",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+  "local": "Rockets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "transmision": "NBA League Pass",
+  "visita": "Thunder"
+ },
+ {
+  "canales": [
+   "Fox Deportes",
+   "ESPN",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "15:05",
+  "liga": "NFL · Semana 16",
+  "local": "Raiders",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+  "transmision": "FOX",
+  "visita": "Titans"
+ },
+ {
+  "canales": [
+   "CBS",
+   "Fox Deportes",
+   "ESPN"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "15:25",
+  "liga": "NFL · Semana 16",
+  "local": "Chiefs",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+  "transmision": "CBS",
+  "visita": "49ers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Cavaliers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+  "transmision": "NBA League Pass",
+  "visita": "Wizards"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Heat",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
   "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
   "transmision": "NBA League Pass",
   "visita": "Hornets"
  },
  {
   "canales": [
-   "Fox Deportes",
    "ESPN",
-   "Telemundo"
+   "TNT",
+   "Fox Deportes"
   ],
-  "deporte": "NFL",
+  "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "15:30",
-  "liga": "NFL · Semana 16",
-  "local": "Colts",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-  "transmision": "NFL Network",
-  "visita": "Bengals"
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Knicks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+  "transmision": "NBA League Pass",
+  "visita": "Nets"
  },
  {
   "canales": [
@@ -156,65 +253,99 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "16:00",
+  "fecha": "2026-12-27",
+  "hora": "17:00",
   "liga": "NBA",
-  "local": "Jazz",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+  "local": "Magic",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "transmision": "NBA League Pass",
+  "visita": "Bucks"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Kings",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+  "transmision": "NBA League Pass",
+  "visita": "Jazz"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "18:00",
+  "liga": "NBA",
+  "local": "Pistons",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+  "transmision": "NBA League Pass",
+  "visita": "Trail Blazers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "18:00",
+  "liga": "NBA",
+  "local": "Spurs",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+  "transmision": "NBA League Pass",
+  "visita": "Hawks"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "liga": "NBA",
+  "local": "Nuggets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
   "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
   "transmision": "NBA League Pass",
   "visita": "Pacers"
  },
  {
   "canales": [
+   "Telemundo",
    "ESPN",
-   "TNT",
    "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "17:00",
-  "liga": "NBA",
-  "local": "Nets",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-  "transmision": "NBA League Pass",
-  "visita": "Pelicans"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "18:00",
-  "liga": "NBA",
-  "local": "Magic",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-  "transmision": "NBA League Pass",
-  "visita": "Raptors"
- },
- {
-  "canales": [
-   "Fox Deportes",
-   "ESPN",
-   "Telemundo"
   ],
   "deporte": "NFL",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "19:00",
+  "estelar": true,
+  "fecha": "2026-12-27",
+  "hora": "19:20",
   "liga": "NFL · Semana 16",
-  "local": "Vikings",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-  "transmision": "NFL Network",
-  "visita": "Commanders"
+  "local": "Cowboys",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+  "transmision": "NBC / Peacock",
+  "visita": "Jaguars"
  },
  {
   "canales": [
@@ -224,14 +355,14 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "19:00",
+  "fecha": "2026-12-27",
+  "hora": "19:30",
   "liga": "NBA",
-  "local": "Bulls",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+  "local": "Warriors",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
   "transmision": "NBA League Pass",
-  "visita": "Pistons"
+  "visita": "Timberwolves"
  },
  {
   "canales": [
@@ -241,30 +372,30 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "19:00",
-  "liga": "NBA",
-  "local": "Mavericks",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-  "transmision": "NBA TV",
-  "visita": "Suns"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-26",
-  "hora": "21:30",
+  "fecha": "2026-12-27",
+  "hora": "20:00",
   "liga": "NBA",
   "local": "Clippers",
   "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
   "transmision": "NBA League Pass",
+  "visita": "76ers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-27",
+  "hora": "20:00",
+  "liga": "NBA",
+  "local": "Lakers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+  "transmision": "NBA TV",
   "visita": "Grizzlies"
  }
 ]
