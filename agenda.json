@@ -1,163 +1,81 @@
 [
  {
   "canales": [
-   "ESPN",
-   "Fox Deportes"
+   "TNT"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:30",
-  "liga": "Premier League",
-  "local": "Coventry City",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Brentford"
+  "fecha": "2026-12-31",
+  "hora": "02:00",
+  "liga": "A-League",
+  "local": "Central Coast Mariners",
+  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Central_Coast_Mariners_Football_Club_logo.svg/250px-Central_Coast_Mariners_Football_Club_logo.svg.png",
+  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Melbourne_City_FC.svg/250px-Melbourne_City_FC.svg.png",
+  "transmision": "TNT Sports 1",
+  "visita": "Melbourne City"
  },
  {
   "canales": [
-   "ESPN",
-   "Fox Deportes"
+   "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:30",
-  "liga": "Premier League",
-  "local": "Crystal Palace",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Bournemouth"
+  "fecha": "2026-12-31",
+  "hora": "05:00",
+  "liga": "Taça de Portugal",
+  "local": "Felgueiras",
+  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/F.C._Felgueiras_%282006%29_logo.svg/250px-F.C._Felgueiras_%282006%29_logo.svg.png",
+  "logoVisita": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/S%C3%ADmbolo_Estrela_da_Amadora.svg/250px-S%C3%ADmbolo_Estrela_da_Amadora.svg.png",
+  "transmision": "Canal 11 / ESPN",
+  "visita": "Estrela Amadora"
  },
  {
   "canales": [
-   "ESPN",
-   "Fox Deportes"
+   "Fox Deportes",
+   "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:30",
-  "liga": "Premier League",
-  "local": "Fulham",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Arsenal"
+  "fecha": "2026-12-31",
+  "hora": "07:10",
+  "liga": "Liga Saudí",
+  "local": "Al Ittifaq",
+  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/Al-Ettifaq_FC_logo.svg/250px-Al-Ettifaq_FC_logo.svg.png",
+  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0f/Al-Fayha_FC.svg/250px-Al-Fayha_FC.svg.png",
+  "transmision": "DAZN / Thmanyah",
+  "visita": "Al Fayha"
  },
  {
   "canales": [
-   "ESPN",
-   "Fox Deportes"
+   "Fox Deportes",
+   "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:30",
-  "liga": "Premier League",
-  "local": "Manchester United",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Sunderland"
+  "fecha": "2026-12-31",
+  "hora": "09:10",
+  "liga": "Liga Saudí",
+  "local": "Al Kholood",
+  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b6/Al_Kholood_Club_Logo.svg/250px-Al_Kholood_Club_Logo.svg.png",
+  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/Al-Hazem_FC_Logo.svg/250px-Al-Hazem_FC_Logo.svg.png",
+  "transmision": "DAZN / Thmanyah",
+  "visita": "Al Hazm"
  },
  {
   "canales": [
-   "ESPN",
-   "Fox Deportes"
+   "Fox Deportes",
+   "ESPN"
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:30",
-  "liga": "Premier League",
-  "local": "Newcastle United",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Nottingham Forest"
- },
- {
-  "canales": [
-   "Golazo",
-   "CBS"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:45",
-  "liga": "Scottish Premiership",
-  "local": "Dundee United",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bf/Dundee_United_FC_crest.svg/250px-Dundee_United_FC_crest.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/71/Celtic_FC_crest.svg/250px-Celtic_FC_crest.svg.png",
-  "transmision": "CBS Sports Golazo / Paramount+",
-  "visita": "Celtic"
- },
- {
-  "canales": [
-   "Golazo",
-   "CBS"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "13:45",
-  "liga": "Scottish Premiership",
-  "local": "Rangers",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/43/Rangers_FC.svg/250px-Rangers_FC.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Dundee_FC_2025_Crest.svg/250px-Dundee_FC_2025_Crest.svg.png",
-  "transmision": "CBS Sports Golazo / Paramount+",
-  "visita": "Dundee"
- },
- {
-  "canales": [
-   "Telemundo",
-   "ESPN",
-   "Fox Deportes"
-  ],
-  "deporte": "Fútbol",
-  "estelar": true,
-  "fecha": "2026-12-30",
-  "hora": "14:15",
-  "liga": "Premier League",
-  "local": "Aston Villa",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-  "transmision": "USA Network / Telemundo",
-  "visita": "Liverpool"
- },
- {
-  "canales": [
-   "ESPN",
-   "Fox Deportes"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "14:15",
-  "liga": "Premier League",
-  "local": "Ipswich Town",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-  "transmision": "Peacock / USA Network",
-  "visita": "Chelsea"
- },
- {
-  "canales": [
-   "beIN"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "14:15",
-  "liga": "Liga Portugal",
-  "local": "Estoril",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/94/GD_Estoril_Praia_logo.svg/250px-GD_Estoril_Praia_logo.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/F.C._Alverca_logo.svg/250px-F.C._Alverca_logo.svg.png",
-  "transmision": "beIN SPORTS en Español",
-  "visita": "Alverca"
+  "fecha": "2026-12-31",
+  "hora": "11:00",
+  "liga": "Liga Saudí",
+  "local": "Al Ittihad",
+  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/87/Al-Ittihad_Club_%28Jeddah%29_logo.svg/250px-Al-Ittihad_Club_%28Jeddah%29_logo.svg.png",
+  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/08/Al_Taawoun_FC_Logo.svg/250px-Al_Taawoun_FC_Logo.svg.png",
+  "transmision": "DAZN / Thmanyah",
+  "visita": "Al Taawon"
  },
  {
   "canales": [
@@ -167,31 +85,14 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "18:00",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
   "liga": "NBA",
-  "local": "Pistons",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-  "transmision": "NBA League Pass",
-  "visita": "Pelicans"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "18:30",
-  "liga": "NBA",
-  "local": "Raptors",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+  "local": "Hornets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
   "transmision": "NBA TV",
-  "visita": "Wizards"
+  "visita": "Spurs"
  },
  {
   "canales": [
@@ -201,14 +102,99 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
+  "hora": "14:00",
+  "liga": "NBA",
+  "local": "Hawks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "transmision": "NBA League Pass",
+  "visita": "Bucks"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
+  "hora": "14:00",
+  "liga": "NBA",
+  "local": "Cavaliers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+  "transmision": "NBA League Pass",
+  "visita": "Clippers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
+  "hora": "14:00",
+  "liga": "NBA",
+  "local": "Pacers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+  "transmision": "NBA League Pass",
+  "visita": "Magic"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
+  "hora": "15:00",
+  "liga": "NBA",
+  "local": "Timberwolves",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+  "transmision": "Prime Video",
+  "visita": "Nuggets"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
+  "hora": "17:00",
+  "liga": "NBA",
+  "local": "Kings",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+  "transmision": "NBA League Pass",
+  "visita": "Nets"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
   "hora": "19:00",
   "liga": "NBA",
-  "local": "Bulls",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+  "local": "Pelicans",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
   "transmision": "NBA League Pass",
-  "visita": "Celtics"
+  "visita": "Lakers"
  },
  {
   "canales": [
@@ -218,47 +204,47 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
+  "hora": "19:00",
+  "liga": "NBA",
+  "local": "Thunder",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+  "transmision": "NBA League Pass",
+  "visita": "Heat"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "Fox Deportes",
+   "Telemundo"
+  ],
+  "deporte": "NFL",
+  "estelar": true,
+  "fecha": "2026-12-31",
+  "hora": "19:15",
+  "liga": "NFL · Semana 17",
+  "local": "Bengals",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+  "transmision": "Prime Video",
+  "visita": "Ravens"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2026-12-31",
   "hora": "20:00",
   "liga": "NBA",
   "local": "Suns",
   "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-  "transmision": "NBA League Pass",
-  "visita": "76ers"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "20:00",
-  "liga": "NBA",
-  "local": "Jazz",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
   "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-  "transmision": "NBA League Pass",
-  "visita": "Knicks"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2026-12-30",
-  "hora": "21:00",
-  "liga": "NBA",
-  "local": "Warriors",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
   "transmision": "NBA TV",
-  "visita": "Rockets"
+  "visita": "Knicks"
  }
 ]
