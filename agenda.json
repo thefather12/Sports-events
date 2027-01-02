@@ -1,49 +1,35 @@
 [
  {
   "canales": [
-   "Golazo",
-   "CBS"
-  ],
-  "deporte": "Fútbol",
-  "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "06:30",
-  "liga": "Championship",
-  "local": "Millwall",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/98/Millwall_FC_crest.svg/250px-Millwall_FC_crest.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Wolverhampton_Wanderers_FC_crest.svg/250px-Wolverhampton_Wanderers_FC_crest.svg.png",
-  "transmision": "Sky Sports / Paramount+",
-  "visita": "Wolverhampton Wanderers"
- },
- {
-  "canales": [
+   "Telemundo",
+   "ESPN",
    "Fox Deportes"
   ],
   "deporte": "Fútbol",
-  "estelar": true,
-  "fecha": "2027-01-01",
-  "hora": "10:30",
-  "liga": "Liga Saudí",
-  "local": "Al-Nassr",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Al_Hilal_SFC_Logo.svg/250px-Al_Hilal_SFC_Logo.svg.png",
-  "transmision": "Fox Sports 2 / Fox Deportes",
-  "visita": "Al-Hilal"
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "06:30",
+  "liga": "Premier League",
+  "local": "Brighton",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "transmision": "USA Network / Telemundo",
+  "visita": "Manchester United"
  },
  {
   "canales": [
-   "TNT"
+   "ESPN"
   ],
-  "deporte": "Fútbol americano",
+  "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "11:00",
-  "liga": "Cotton Bowl · CFP",
-  "local": "Iowa",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-  "transmision": "TNT / TBS / truTV",
-  "visita": "Notre Dame"
+  "fecha": "2027-01-02",
+  "hora": "07:00",
+  "liga": "LaLiga",
+  "local": "Rayo Vallecano",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "transmision": "ESPN Deportes / ESPN+",
+  "visita": "Atlético Madrid"
  },
  {
   "canales": [
@@ -52,14 +38,30 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "11:30",
-  "liga": "Championship",
-  "local": "Burnley",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6d/Burnley_FC_Logo.svg/250px-Burnley_FC_Logo.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9c/Sheffield_United_FC_logo.svg/250px-Sheffield_United_FC_logo.svg.png",
-  "transmision": "Sky Sports / Paramount+",
-  "visita": "Sheffield United"
+  "fecha": "2027-01-02",
+  "hora": "08:00",
+  "liga": "Serie A",
+  "local": "Fiorentina",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+  "transmision": "Paramount+ / CBS Sports Golazo",
+  "visita": "Lazio"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "09:00",
+  "liga": "Premier League",
+  "local": "Arsenal",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "transmision": "Peacock",
+  "visita": "Ipswich Town"
  },
  {
   "canales": [
@@ -69,29 +71,138 @@
   ],
   "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "14:00",
+  "fecha": "2027-01-02",
+  "hora": "09:00",
   "liga": "Premier League",
-  "local": "Leeds United",
-  "logoLocal": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/54/Leeds_United_F.C._logo.svg/250px-Leeds_United_F.C._logo.svg.png",
-  "logoVisita": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7c/Everton_FC_logo.svg/250px-Everton_FC_logo.svg.png",
-  "transmision": "USA Network / Universo / Telemundo",
-  "visita": "Everton"
+  "local": "Liverpool",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "transmision": "USA Network / Telemundo",
+  "visita": "Coventry City"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "09:00",
+  "liga": "Premier League",
+  "local": "Brentford",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "transmision": "Peacock",
+  "visita": "Crystal Palace"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "09:00",
+  "liga": "Premier League",
+  "local": "Nottingham Forest",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "transmision": "Peacock",
+  "visita": "Fulham"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "09:00",
+  "liga": "Premier League",
+  "local": "Sunderland",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
+  "transmision": "Peacock",
+  "visita": "Hull City"
  },
  {
   "canales": [
    "ESPN"
   ],
-  "deporte": "Fútbol americano",
+  "deporte": "Fútbol",
   "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "15:00",
-  "liga": "Peach Bowl · CFP",
-  "local": "BYU",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-  "transmision": "ABC / ESPN",
-  "visita": "Georgia"
+  "fecha": "2027-01-02",
+  "hora": "09:15",
+  "liga": "LaLiga",
+  "local": "Levante",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+  "transmision": "ESPN+ / ESPN Deportes",
+  "visita": "Valencia"
+ },
+ {
+  "canales": [
+   "beIN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "10:00",
+  "liga": "Ligue 1",
+  "local": "Brest",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+  "transmision": "beIN Sports",
+  "visita": "Marseille"
+ },
+ {
+  "canales": [
+   "Golazo",
+   "CBS"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "11:00",
+  "liga": "Serie A",
+  "local": "Roma",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+  "transmision": "Paramount+ / CBS Sports Golazo",
+  "visita": "Frosinone"
+ },
+ {
+  "canales": [
+   "Telemundo",
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "11:30",
+  "liga": "Premier League",
+  "local": "Bournemouth",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "transmision": "NBC / Peacock / Universo",
+  "visita": "Aston Villa"
+ },
+ {
+  "canales": [
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "11:30",
+  "liga": "LaLiga",
+  "local": "Real Sociedad",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+  "transmision": "ESPN+ / ESPN Deportes",
+  "visita": "Osasuna"
  },
  {
   "canales": [
@@ -101,14 +212,93 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
+  "hora": "12:00",
+  "liga": "NBA",
+  "local": "Hornets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "transmision": "NBA League Pass",
+  "visita": "Cavaliers"
+ },
+ {
+  "canales": [
+   "Golazo",
+   "CBS"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "13:45",
+  "liga": "Serie A",
+  "local": "Monza",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "transmision": "Paramount+ / CBS Sports Golazo",
+  "visita": "AC Milan"
+ },
+ {
+  "canales": [
+   "ESPN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": true,
+  "fecha": "2027-01-02",
+  "hora": "14:00",
+  "liga": "LaLiga · Derbi catalán",
+  "local": "Espanyol",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "transmision": "ESPN Deportes / ESPN+",
+  "visita": "Barcelona"
+ },
+ {
+  "canales": [
+   "beIN"
+  ],
+  "deporte": "Fútbol",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "14:00",
+  "liga": "Ligue 1",
+  "local": "Monaco",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+  "transmision": "beIN Sports",
+  "visita": "Nice"
+ },
+ {
+  "canales": [
+   "Telemundo",
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "15:30",
+  "liga": "NFL · Semana 17",
+  "local": "Jaguars",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+  "transmision": "NBC / Peacock",
+  "visita": "Commanders"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2027-01-02",
   "hora": "16:00",
   "liga": "NBA",
-  "local": "Wizards",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "local": "Nuggets",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
   "transmision": "NBA TV",
-  "visita": "Spurs"
+  "visita": "Knicks"
  },
  {
   "canales": [
@@ -118,96 +308,64 @@
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "hora": "18:30",
   "liga": "NBA",
-  "local": "Pistons",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-  "transmision": "NBA League Pass",
-  "visita": "Magic"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "18:30",
-  "liga": "NBA",
-  "local": "Raptors",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-  "transmision": "NBA League Pass",
-  "visita": "Clippers"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "19:00",
-  "liga": "NBA",
-  "local": "Bucks",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-  "transmision": "NBA League Pass",
-  "visita": "76ers"
- },
- {
-  "canales": [
-   "ESPN"
-  ],
-  "deporte": "Fútbol americano",
-  "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "19:00",
-  "liga": "Rose Bowl · CFP",
-  "local": "Texas",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-  "transmision": "ESPN",
-  "visita": "Wake Forest"
- },
- {
-  "canales": [
-   "ESPN",
-   "TNT",
-   "Fox Deportes"
-  ],
-  "deporte": "NBA",
-  "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "19:30",
-  "liga": "NBA",
-  "local": "Rockets",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+  "local": "Hawks",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
   "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
   "transmision": "NBA TV",
   "visita": "Mavericks"
  },
  {
   "canales": [
+   "Telemundo",
+   "ESPN",
+   "Fox Deportes"
+  ],
+  "deporte": "NFL",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "19:00",
+  "liga": "NFL · Semana 17",
+  "local": "Chargers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+  "transmision": "Peacock",
+  "visita": "Chiefs"
+ },
+ {
+  "canales": [
    "ESPN",
    "TNT",
    "Fox Deportes"
   ],
   "deporte": "NBA",
   "estelar": false,
-  "fecha": "2027-01-01",
-  "hora": "20:30",
+  "fecha": "2027-01-02",
+  "hora": "19:00",
   "liga": "NBA",
-  "local": "Jazz",
-  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+  "local": "Bulls",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
   "transmision": "NBA League Pass",
+  "visita": "Lakers"
+ },
+ {
+  "canales": [
+   "ESPN",
+   "TNT",
+   "Fox Deportes"
+  ],
+  "deporte": "NBA",
+  "estelar": false,
+  "fecha": "2027-01-02",
+  "hora": "21:00",
+  "liga": "NBA",
+  "local": "Trail Blazers",
+  "logoLocal": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+  "logoVisita": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+  "transmision": "NBA TV",
   "visita": "Celtics"
  }
 ]
